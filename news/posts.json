@@ -104,8 +104,8 @@
   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90aWtWZzhKMW1vQkRkS0pEandLUHBVeG1PdzByZ18wYXlBZ1I0OGpLNlYzVW1WUnFDZHNqWGQyXzNzX0J6cExPcVJxYXM0SW_SAUtBVV95cUxNMG5uUkxuSGxJeFFSYkVSZHBKVWpUbzRROVBMMXZfdDJxZUhYRDlOd2xfZFEyRXZ1SXpob3JkUEJ2ZEJnTUJ6T2drdU0?oc=5",
   "translations": {
    "zh": {
-    "title": "俄罗斯自12月3日起禁止进口印度一家工厂的虾",
-    "summary": "据国际文传电讯社报道，俄罗斯联邦兽医和植物卫生监督局将从12月3日起禁止从印度一家企业进口虾。向俄罗斯出口虾的出口商应检查其供应是否受此限制影响。"
+    "title": "俄罗斯自12月3日起禁止进口印度一家工厂的虾类产品",
+    "summary": "据国际文传电讯社报道，俄罗斯联邦兽医和植物卫生监督局将从12月3日起禁止进口印度一家企业的虾类产品。对俄出口虾类的供应商应检查其供应是否受此限制影响。"
    },
    "tr": {
     "title": "Rusya, 3 Aralık'tan itibaren bir Hint tesisinden karides ithalatını yasaklayacak",
@@ -113,7 +113,11 @@
    },
    "ar": {
     "title": "روسيا ستحظر استيراد الجمبري من مصنع هندي اعتبارًا من 3 ديسمبر",
-    "summary": "وفقًا لوكالة إنترفاكس، ستحظر روسيلخوزنادزور شحنات الجمبري من مؤسسة هندية اعتبارًا من 3 ديسمبر. يجب على مصدري الجمبري إلى روسيا التحقق مما إذا كانت إمداداتهم تتأثر بهذا القيد."
+    "summary": "وفقًا لوكالة إنترفاكس، ستحظر الهيئة الفيدرالية للرقابة البيطرية والنباتية شحنات الجمبري من إحدى الشركات الهندية اعتبارًا من 3 ديسمبر. يجب على مصدري الجمبري إلى روسيا التحقق مما إذا كانت إمداداتهم متأثرة بهذا القيد."
+   },
+   "fa": {
+    "title": "روسیه از سوم دسامبر واردات میگو از یک کارخانه هندی را ممنوع می‌کند",
+    "summary": "به گزارش اینترفکس، سازمان فدرال نظارت دامپزشکی و گیاه‌پزشکی روسیه از سوم دسامبر حمل محموله‌های میگو از یک شرکت هندی را ممنوع خواهد کرد. صادرکنندگان میگو به روسیه باید بررسی کنند که آیا تأمین‌هایشان تحت تأثیر این محدودیت قرار می‌گیرد یا خیر."
    }
   },
   "topic": "Пошлины и ставки",
@@ -349,11 +353,11 @@
   "translations": {
    "tr": {
     "title": "EAEU gümrük vergisi gelirleri 900 milyon dolar azaldı",
-    "summary": "Ratel.kz, EAEU bütçelerine yapılan ithalat gümrük vergisi gelirlerinin düştüğünü bildiriyor. İhracatçıların, bunun ithat hacmindeki veya vergi oranlarındaki değişiklikleri yansıtarak ticaret ortamını etkileyebileceğini not etmeleri gerekiyor."
+    "summary": "Ratel.kz, EAEU bütçelerine yapılan ithalat gümrük vergisi gelirlerinin düştüğünü bildiriyor. İhracatçıların, bunun ithat hacmindeki veya gümrük vergisi oranlarındaki değişiklikleri yansıtabileceğini ve ticaret ortamını etkileyebileceğini not etmeleri gerekiyor."
    },
    "ar": {
     "title": "انخفضت إيرادات الجمارك في الاتحاد الاقتصادي الأوراسي بمقدار 900 مليون دولار",
-    "summary": "يذكر Ratel.kz أن إيرادات الرسوم الجمركية على الواردات لميزانيات الاتحاد الاقتصادي الأوراسي قد انخفضت. يجب على المصدرين ملاحظة أن هذا قد يعكس تغييرات في أحجام الواردات أو معدلات الرسوم التي تؤثر على البيئة التجارية."
+    "summary": "تقرير Ratel.kz أن إيرادات الرسوم الجمركية على الواردات لميزانيات الاتحاد الاقتصادي الأوراسي قد انخفضت. يجب على المصدرين ملاحظة أن هذا قد يعكس تغييرات في أحجام الواردات أو معدلات الرسوم التي تؤثر على بيئة التجارة."
    },
    "fa": {
     "title": "درآمدهای گمرکی اتحادیه اقتصادی اوراسیا 900 میلیون دلار کاهش یافت",
@@ -406,8 +410,8 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQRnRmOHg3VUNDYUY1UnNFYVRGMk0yRk13eDk2VlA4dGY0REdUb1BPdnhiWkJULXpZaEd5djNLTC01MzBfOG02TWNMd0JEQWpaXzJvck5ZWFhNN3BwMFdyd2lFejdwWGpEVk43QXM4NVlEc1hYX0E?oc=5",
   "translations": {
    "tr": {
-    "title": "2025 için EAİT ithalat vergileri 14,4 milyar dolara düştü",
-    "summary": "Airpress.kz, 2025 için EAİT ithalat vergilerinin 14,4 milyar dolara düştüğünü bildiriyor. Bu, bölgeye ihracat yapanlar için genel gümrük geliri ortamında bir değişikliğe işaret ediyor olabilir."
+    "title": "EAEU 2025 ithalat vergileri 14,4 milyar dolara düştü",
+    "summary": "Airpress.kz'ın haberine göre, EAEU 2025 ithalat vergileri 14,4 milyar dolara düştü. Bu, bölgeye ihracat yapanlar için genel gümrük geliri ortamında bir değişikliğe işaret ediyor olabilir."
    },
    "fa": {
     "title": "حقوق گمرکی واردات اتحادیه اقتصادی اوراسیا برای سال 2025 به 14.4 میلیارد دلار کاهش یافت",
@@ -415,7 +419,7 @@
    },
    "ar": {
     "title": "انخفضت رسوم استيراد الاتحاد الاقتصادي الأوراسي لعام 2025 إلى 14.4 مليار دولار",
-    "summary": "تقرير Airpress.kz أن رسوم استيراد الاتحاد الاقتصادي الأوراسي لعام 2025 انخفضت إلى 14.4 مليار دولار. قد يشير هذا إلى تغيير في بيئة إيرادات الرسوم الجمركية الإجمالية للمصدرين إلى المنطقة."
+    "summary": "تقرير Airpress.kz أن رسوم استيراد الاتحاد الاقتصادي الأوراسي لعام 2025 انخفضت إلى 14.4 مليار دولار. قد يشير هذا إلى تغيير في بيئة إيرادات الرسوم الإجمالية للمصدرين إلى المنطقة."
    }
   },
   "topic": "Пошлины и ставки",
