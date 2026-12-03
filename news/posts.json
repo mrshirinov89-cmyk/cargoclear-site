@@ -12,15 +12,19 @@
   "translations": {
    "zh": {
     "title": "自12月12日起，关税缴纳新期限生效",
-    "summary": "Uchet.kz报道，自12月12日起，确保关税缴纳的新期限生效。向俄罗斯发货的出口商应向其报关行核对更新后的付款时间表。"
+    "summary": "Uchet.kz报道，自12月12日起，确保关税缴纳的新期限生效。向俄罗斯发货的出口商应向其报关行核对更新的付款时间表。"
    },
    "tr": {
     "title": "12 Aralık'tan İtibaren Gümrük Vergisi Ödeme Süreleri Yenilendi",
-    "summary": "Uchet.kz, 12 Aralık'tan itibaren geçerli olmak üzere gümrük vergisi ödemelerinin sağlanması için yeni süreler bildirdi. Rusya'ya mal gönderen ihracatçıların, güncellenmiş ödeme takvimini gümrük komisyoncularıyla kontrol etmeleri gerekiyor."
+    "summary": "Uchet.kz, 12 Aralık'tan itibaren geçerli olmak üzere gümrük vergisi ödemelerini sağlamak için yeni süreler bildirdi. Rusya'ya mal gönderen ihracatçıların, güncellenmiş ödeme takvimini gümrük komisyoncularıyla kontrol etmeleri gerekiyor."
    },
    "ar": {
     "title": "مواعيد جديدة لدفع الرسوم الجمركية اعتبارًا من 12 ديسمبر",
-    "summary": "تقرير من Uchet.kz عن مواعيد جديدة لضمان دفع الرسوم الجمركية، سارية المفعول اعتبارًا من 12 ديسمبر. يجب على المصدرين الذين يشحنون البضائع إلى روسيا مراجعة جدول الدفع المحدث مع وسيطهم الجمركي."
+    "summary": "تقرير من Uchet.kz عن مواعيد جديدة لضمان دفع الرسوم الجمركية، سارية المفعول اعتبارًا من 12 ديسمبر. يجب على المصدرين الذين يشحنون البضائع إلى روسيا التحقق من جدول الدفع المحدث مع وسيطهم الجمركي."
+   },
+   "fa": {
+    "title": "مهلت‌های جدید پرداخت عوارض گمرکی از 12 دسامبر",
+    "summary": "Uchet.kz گزارش می‌دهد که مهلت‌های جدید برای تضمین پرداخت عوارض گمرکی از 12 دسامبر اجرایی می‌شود. صادرکنندگانی که کالا به روسیه ارسال می‌کنند باید برنامه پرداخت به‌روزشده را با کارگزار گمرکی خود بررسی کنند."
    }
   },
   "topic": "Пошлины и ставки",
