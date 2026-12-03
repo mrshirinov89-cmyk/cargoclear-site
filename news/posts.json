@@ -1,5 +1,32 @@
 [
  {
+  "news_id": "9d642fd3c536b4b4",
+  "slug": "2026-12-03-new-deadlines-for-customs-duty-payments-from-december-12",
+  "day": "2026-12-03",
+  "title_en": "New deadlines for customs duty payments from December 12",
+  "summary_en": "Uchet.kz reports new deadlines for ensuring customs duty payments, effective from December 12. Exporters shipping goods to Russia should check the updated payment schedule with their customs broker.",
+  "title_ru": "Новые сроки обеспечения таможенных пошлин с 12 декабря",
+  "summary_ru": "По данным Uchet.kz, с 12 декабря вводятся новые сроки обеспечения уплаты таможенных пошлин. Экспортерам, отправляющим товары в Россию, следует уточнить обновленный график платежей у своего таможенного брокера.",
+  "source": "Uchet.kz",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORDlLdERpd0tYc3NqSW5DeVoxY0dDMHlmeVBDZlM1VzBDSHlIZ1FnYUgtTVVYcy1Gc21QS3BJOUZRdHVFTllpd2FzT0w2dURpRUtxVV9JZmRuQWVOMDlXZXo3SDNRYWhoRkNJWkE4NGp3VnlEWjRaRUNWRXl0dnQ5MXNvdnJzb0FTNWc?oc=5",
+  "translations": {
+   "zh": {
+    "title": "自12月12日起，关税缴纳新期限生效",
+    "summary": "Uchet.kz报道，自12月12日起，确保关税缴纳的新期限生效。向俄罗斯发货的出口商应向其报关行核对更新后的付款时间表。"
+   },
+   "tr": {
+    "title": "12 Aralık'tan İtibaren Gümrük Vergisi Ödeme Süreleri Yenilendi",
+    "summary": "Uchet.kz, 12 Aralık'tan itibaren geçerli olmak üzere gümrük vergisi ödemelerinin sağlanması için yeni süreler bildirdi. Rusya'ya mal gönderen ihracatçıların, güncellenmiş ödeme takvimini gümrük komisyoncularıyla kontrol etmeleri gerekiyor."
+   },
+   "ar": {
+    "title": "مواعيد جديدة لدفع الرسوم الجمركية اعتبارًا من 12 ديسمبر",
+    "summary": "تقرير من Uchet.kz عن مواعيد جديدة لضمان دفع الرسوم الجمركية، سارية المفعول اعتبارًا من 12 ديسمبر. يجب على المصدرين الذين يشحنون البضائع إلى روسيا مراجعة جدول الدفع المحدث مع وسيطهم الجمركي."
+   }
+  },
+  "topic": "Пошлины и ставки",
+  "photo": "customs paperwork deadline"
+ },
+ {
   "news_id": "619b50f6c50729e1",
   "slug": "2026-12-03-belarusian-products-banned-from-import-into-pskov-region",
   "day": "2026-12-03",
@@ -539,11 +566,11 @@
   "translations": {
    "tr": {
     "title": "EAEU gümrük vergisi gelirleri 900 milyon dolar azaldı",
-    "summary": "Ratel.kz, EAEU bütçelerine yapılan ithalat gümrük vergisi gelirlerinin düştüğünü bildiriyor. İhracatçıların, bunun ticaret ortamını etkileyen ithalat hacimlerindeki veya gümrük vergisi oranlarındaki değişiklikleri yansıtabileceğini not etmeleri gerekiyor."
+    "summary": "Ratel.kz, EAEU bütçelerine yapılan ithalat gümrük vergisi gelirlerinin düştüğünü bildiriyor. İhracatçılar, bunun ticaret ortamını etkileyen ithalat hacimlerindeki veya vergi oranlarındaki değişiklikleri yansıtabileceğini not etmelidir."
    },
    "ar": {
-    "title": "انخفضت إيرادات الجمارك في الاتحاد الاقتصادي الأوراسي بمقدار 900 مليون دولار",
-    "summary": "تقرير من Ratel.kz يشير إلى انخفاض إيرادات الرسوم الجمركية على الواردات في ميزانيات الاتحاد الاقتصادي الأوراسي. يجب على المصدرين ملاحظة أن هذا قد يعكس تغييرات في أحجام الواردات أو معدلات الرسوم الجمركية التي تؤثر على بيئة التجارة."
+    "title": "انخفضت إيرادات الرسوم الجمركية للاتحاد الاقتصادي الأوراسي بمقدار 900 مليون دولار",
+    "summary": "يُفيد Ratel.kz بأن إيرادات الرسوم الجمركية على الواردات إلى ميزانيات الاتحاد الاقتصادي الأوراسي قد انخفضت. يجب على المصدرين ملاحظة أن هذا قد يعكس تغييرات في أحجام الواردات أو معدلات الرسوم التي تؤثر على البيئة التجارية."
    },
    "fa": {
     "title": "درآمدهای گمرکی اتحادیه اقتصادی اوراسیا 900 میلیون دلار کاهش یافت",
