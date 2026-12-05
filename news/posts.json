@@ -1,5 +1,129 @@
 [
  {
+  "news_id": "6a402db4b2045010",
+  "slug": "2026-12-05-russian-watchdog-asks-to-stop-sausage-imports-from-belarusia",
+  "day": "2026-12-05",
+  "title_en": "Russian watchdog asks to stop sausage imports from Belarusian plant",
+  "summary_en": "Rosselkhoznadzor has asked to halt shipments of sausages from the Borisov Meat Processing Plant, according to Myasnoy Ekspert. Exporters of similar meat products to Russia should check for potential new restrictions.",
+  "title_ru": "Россельхознадзор попросил остановить поставки колбас из белорусского комбината",
+  "summary_ru": "Россельхознадзор попросил остановить поставки колбас Борисовского мясокомбината, сообщает «Мясной Эксперт». Экспортерам аналогичной мясной продукции в Россию следует проверить возможность новых ограничений.",
+  "source": "Мясной Эксперт",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQzJyTGdhZllzUV9ncDZQb2xNcENyM1piaTN4djVmOGRwUUJjXzIzWUNxMWtidGJoTUN2c2tRcE12a0tIcnRlTVBlelNyazJ6RTl1OW12em5xeEUzX3MtTjNIYmpqQUJQWnFEaGoyR3RDUU1Eb0tMRlR2WFZNckZGLXRsMC1WODZWdnVzU0Rua3ljR0xBRU1lX1Jyc1FZRW5BaHRMMk5OOUNNeUEwRmJPMnB3?oc=5",
+  "translations": {
+   "zh": {
+    "title": "俄罗斯监管机构要求停止进口白俄罗斯工厂香肠",
+    "summary": "据《肉类专家》报道，俄罗斯联邦兽医与植物卫生监督局已要求停止从鲍里索夫肉类加工厂进口香肠。向俄罗斯出口类似肉制品的出口商应检查潜在的新限制。"
+   },
+   "tr": {
+    "title": "Rusya düzenleyici kurumu Belarus fabrikasından sosis ithalatının durdurulmasını istiyor",
+    "summary": "Myasnoy Ekspert'e göre, Rosselkhoznadzor, Borisov Et İşleme Fabrikası'ndan sosis sevkiyatlarının durdurulmasını talep etti. Rusya'ya benzer et ürünleri ihraç eden firmalar olası yeni kısıtlamaları kontrol etmelidir."
+   },
+   "fa": {
+    "title": "ناظر روسی درخواست توقف واردات سوسیس از کارخانه بلاروس را دارد",
+    "summary": "به گزارش «میاسنوی اکسپرت»، روسلخوزنادزور درخواست توقف حمل سوسیس از کارخانه فرآوری گوشت بوریسوف را کرده است. صادرکنندگان محصولات گوشتی مشابه به روسیه باید محدودیت‌های احتمالی جدید را بررسی کنند."
+   },
+   "ar": {
+    "title": "الجهة الرقابية الروسية تطلب وقف استيراد النقانق من مصنع بيلاروسي",
+    "summary": "وفقًا لتقرير \"مياسنوي إكسبيرت\"، طلب روسيلخوزنادزور وقف شحنات النقانق من مصنع بوريسوف لتجهيز اللحوم. يجب على مصدري منتجات اللحوم المماثلة إلى روسيا التحقق من القيود الجديدة المحتملة."
+   }
+  },
+  "topic": "Пошлины и ставки",
+  "photo": "sausage shipment"
+ },
+ {
+  "news_id": "3cb81af93dfc5867",
+  "slug": "2026-12-05-brands-may-be-removed-from-parallel-import-list",
+  "day": "2026-12-05",
+  "title_en": "Brands may be removed from parallel import list",
+  "summary_en": "InvestFuture reports that a request has been made to exclude three brands from the parallel import scheme. Exporters should check if their goods are affected by potential changes to the list of allowed parallel imports.",
+  "title_ru": "Три бренда могут исключить из списка параллельного импорта",
+  "summary_ru": "По данным InvestFuture, поступило предложение исключить три бренда из схемы параллельного импорта. Экспортерам следует проверить, могут ли изменения в перечне разрешенного параллельного ввоза затронуть их товары.",
+  "source": "InvestFuture",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2d5T2ZOSk0wZEVYZ1VOck54TUNBMmZ5LXNxemhsR3diZEM3eGdhRWFuMU00TXdmbXd2ckNOZS1iUzlHZmx2Z1RnVEk4TU85WWF4QkZKRHEwYllsZlRtemw2aW52WUlkd0ZnOXFiX3NtN0tMck4wdk9iQWM4Q181WVB3RlVwOTRBYlRGTGhfeVJ1REY3anBJMEJXN09nSEQ3M2I5TlE5U1lpRkhxVFlqTEdB?oc=5",
+  "translations": {
+   "zh": {
+    "title": "品牌可能被移出平行进口清单",
+    "summary": "InvestFuture报道称，已有人请求将三个品牌排除在平行进口计划之外。出口商应检查其商品是否会受到平行进口允许清单潜在变更的影响。"
+   },
+   "tr": {
+    "title": "Markalar paralel ithalat listesinden çıkarılabilir",
+    "summary": "InvestFuture, paralel ithalat programından üç markanın hariç tutulması için bir talep yapıldığını bildiriyor. İhracatçılar, mallarının izin verilen paralel ithalat listesindeki olası değişikliklerden etkilenip etkilenmeyeceğini kontrol etmelidir."
+   },
+   "fa": {
+    "title": "برندها ممکن است از فهرست واردات موازی حذف شوند",
+    "summary": "InvestFuture گزارش می‌دهد که درخواستی برای حذف سه برند از طرح واردات موازی ارائه شده است. صادرکنندگان باید بررسی کنند که آیا کالاهای آنها تحت تأثیر تغییرات احتمالی فهرست واردات موازی مجاز قرار می‌گیرد یا خیر."
+   },
+   "ar": {
+    "title": "قد يتم إزالة العلامات التجارية من قائمة الاستيراد الموازي",
+    "summary": "تقرير InvestFuture أنّه تم تقديم طلب لاستبعاد ثلاث علامات تجارية من نظام الاستيراد الموازي. يجب على المصدرين التحقق مما إذا كانت بضائعهم ستتأثر بالتغييرات المحتملة في قائمة الاستيراد الموازي المسموح به."
+   }
+  },
+  "topic": "Ограничения и санкции",
+  "photo": "parallel import goods"
+ },
+ {
+  "news_id": "94600a3572121be4",
+  "slug": "2026-12-05-russia-introduces-mandatory-labeling-for-flour-and-rice",
+  "day": "2026-12-05",
+  "title_en": "Russia introduces mandatory labeling for flour and rice",
+  "summary_en": "Bryanskaya Guberniya reports that Russia has introduced mandatory labeling for flour and rice. Exporters of these goods to Russia should check the new labeling requirements.",
+  "title_ru": "В России ввели обязательную маркировку муки и риса",
+  "summary_ru": "Издание «Брянская Губерния» сообщает о введении в России обязательной маркировки для муки и риса. Экспортерам этих товаров в Россию следует ознакомиться с новыми требованиями.",
+  "source": "Брянская Губерния",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EcXlZYkJMUU50NV9LcGFMM2NxMHk1dF91dElDLVBYSE12V2lkc2ZObjJYR0ZzVDZyVG56V3I2Y2llc2ZTcnNxc3V6S052dw?oc=5",
+  "translations": {
+   "zh": {
+    "title": "俄罗斯对面粉和大米实施强制标签制度",
+    "summary": "《布良斯克省报》报道，俄罗斯已对面粉和大米实施强制标签制度。向俄罗斯出口这些商品的出口商应核查新的标签要求。"
+   },
+   "tr": {
+    "title": "Rusya un ve pirinç için zorunlu etiketleme getirdi",
+    "summary": "Bryanskaya Guberniya'nın bildirdiğine göre, Rusya un ve pirinç için zorunlu etiketleme getirdi. Bu ürünleri Rusya'ya ihraç eden ihracatçıların yeni etiketleme gerekliliklerini kontrol etmeleri gerekiyor."
+   },
+   "fa": {
+    "title": "روسیه برچسب‌گذاری اجباری برای آرد و برنج را معرفی کرد",
+    "summary": "بر اساس گزارش بریانسکایا گوبرنیا، روسیه برچسب‌گذاری اجباری برای آرد و برنج را معرفی کرده است. صادرکنندگان این کالاها به روسیه باید الزامات جدید برچسب‌گذاری را بررسی کنند."
+   },
+   "ar": {
+    "title": "روسيا تفرض وضع العلامات الإلزامي للدقيق والأرز",
+    "summary": "تقرير من بريانسكايا غوبرنيا يشير إلى أن روسيا فرضت وضع العلامات الإلزامي للدقيق والأرز. يجب على مصدري هذه السلع إلى روسيا التحقق من متطلبات وضع العلامات الجديدة."
+   }
+  },
+  "topic": "Маркировка и сертификация",
+  "photo": "flour rice bags"
+ },
+ {
+  "news_id": "17b712bc7056cf53",
+  "slug": "2026-12-05-rules-for-labeling-jewelry-products",
+  "day": "2026-12-05",
+  "title_en": "Rules for labeling jewelry products",
+  "summary_en": "MyBuh.kz reports on rules for labeling jewelry. Exporters of such goods to Russia should check the new labeling requirements.",
+  "title_ru": "Правила маркировки ювелирных изделий",
+  "summary_ru": "MyBuh.kz сообщает о правилах маркировки ювелирных изделий. Экспортерам таких товаров в Россию следует проверить новые требования к маркировке.",
+  "source": "MyBuh.kz",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uWFRhV21HNklXVDlrdTZ1bkh5VGdoQ3l2V0RaOFpEWVFuRUIwd0k2cUhOOXBGUEh6cVphd2dYT1lmOGhkcTRJMERXSm9jUnQyY3YzeFhDcmVQaTRBNGVJMXQtU1I0cG00MXRMaWdRekFEbnZNMHc?oc=5",
+  "translations": {
+   "zh": {
+    "title": "珠宝产品标签规则",
+    "summary": "MyBuh.kz 报道了珠宝标签规则。向俄罗斯出口此类商品的出口商应核查新的标签要求。"
+   },
+   "tr": {
+    "title": "Mücevher ürünleri etiketleme kuralları",
+    "summary": "MyBuh.kz, mücevher etiketleme kurallarını bildiriyor. Rusya'ya bu tür malları ihraç edenler yeni etiketleme gerekliliklerini kontrol etmelidir."
+   },
+   "fa": {
+    "title": "قوانین برچسب‌گذاری محصولات جواهرات",
+    "summary": "MyBuh.kz در مورد قوانین برچسب‌گذاری جواهرات گزارش می‌دهد. صادرکنندگان این کالاها به روسیه باید الزامات جدید برچسب‌گذاری را بررسی کنند."
+   },
+   "ar": {
+    "title": "قواعد وضع العلامات على منتجات المجوهرات",
+    "summary": "يُبلغ MyBuh.kz عن قواعد وضع العلامات على المجوهرات. يجب على مصدري هذه السلع إلى روسيا التحقق من متطلبات وضع العلامات الجديدة."
+   }
+  },
+  "topic": "Маркировка и сертификация",
+  "photo": "jewelry labeling"
+ },
+ {
   "news_id": "1ce955a3e075b366",
   "slug": "2026-12-04-delivery-and-insurance-costs-to-be-included-in-customs-value",
   "day": "2026-12-04",
