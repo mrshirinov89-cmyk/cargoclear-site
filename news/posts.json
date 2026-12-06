@@ -43,15 +43,19 @@
   "translations": {
    "zh": {
     "title": "奥塞梯因害虫问题禁止进口土耳其橘子",
-    "summary": "奥塞梯电视台报道，由于发现危险害虫，超过20吨来自土耳其的橘子被禁止进口到奥塞梯。向俄罗斯出口新鲜农产品的企业应检查类似的植物检疫限制。"
+    "summary": "奥塞梯电视台报道，超过20吨来自土耳其的橘子因危险害虫被禁止进口到奥塞梯。向俄罗斯出口新鲜农产品的出口商应检查类似的植物检疫限制。"
    },
    "tr": {
     "title": "Osetya, zararlı böcek nedeniyle Türk mandalinalarının ithalatını yasakladı",
-    "summary": "Osetya TV'nin haberine göre, tehlikeli bir zararlı böcek nedeniyle Türkiye'den gelen 20 tondan fazla mandalina Osetya'ya ithal edilmekten yasaklandı. Rusya'ya taze ürün ihraç eden firmalar benzer bitki sağlığı kısıtlamalarını kontrol etmelidir."
+    "summary": "Osetya TV'nin haberine göre, tehlikeli bir zararlı böcek nedeniyle Türkiye'den gelen 20 tondan fazla mandalina Osetya'ya ithal edilmekten yasaklandı. Rusya'ya taze ürün ihraç eden ihracatçılar benzer fitosaniter kısıtlamaları kontrol etmelidir."
    },
    "ar": {
     "title": "أوسيتيا تحظر استيراد اليوسفي التركي بسبب آفة",
     "summary": "تذكر تقارير تلفزيون أوسيتيا أنه تم حظر استيراد أكثر من 20 طناً من اليوسفي من تركيا إلى أوسيتيا بسبب آفة خطيرة. يجب على مصدري المنتجات الطازجة إلى روسيا التحقق من قيود الصحة النباتية المماثلة."
+   },
+   "fa": {
+    "title": "اوستیای شمالی-آلانیا به دلیل آفت، واردات نارنگی‌های ترکیه را ممنوع کرد",
+    "summary": "تلویزیون اوستیای شمالی-آلانیا گزارش می‌دهد که بیش از 20 تن نارنگی از ترکیه به دلیل یک آفت خطرناک از ورود به اوستیای شمالی-آلانیا منع شده‌اند. صادرکنندگان محصولات تازه به روسیه باید محدودیت‌های قرنطینه گیاهی مشابه را بررسی کنند."
    }
   },
   "topic": "Ограничения и санкции",
