@@ -1,5 +1,67 @@
 [
  {
+  "news_id": "28f3afa60f4262af",
+  "slug": "2026-12-07-russian-government-backs-new-seafood-import-restrictions",
+  "day": "2026-12-07",
+  "title_en": "Russian government backs new seafood import restrictions",
+  "summary_en": "The Russian government has supported new restrictions on seafood imports, according to TKS.RU. Exporters of seafood to Russia may face new duties and should check the updated regulations.",
+  "title_ru": "Правительство поддержало новые ограничения на импорт морепродуктов",
+  "summary_ru": "Правительство России поддержало новые ограничения на импорт морепродуктов, сообщает TKS.RU. Экспортерам морепродуктов в Россию следует проверить обновленные правила, так как могут быть введены новые пошлины.",
+  "source": "TKS.RU",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNkFhMThXTlE1cHVDMG85OGpERzVBS1VETTZKekhtZUZPY3cwX1cyekJzamxaNExoWTVKTHo1a3QxT0pvdnJuR21QWDg2emwtUG5PanlnZGN5NF9xNWRqekR4cF9KNFZTaGhaS2VCM21Qd1BITUZNWks1enZnbU51UllyQXU3QkIwS0YzNXdNWFlwZ3pldW84dU9aekFnRmJfWkRWa0s2dHFCaklJSHJ3VGlvZmxTTnFhLW9QMmFTQ0huZXZqS0RDb2hYRGdGMEpiOGVBa0pDVjE?oc=5",
+  "translations": {
+   "zh": {
+    "title": "俄罗斯政府支持新的海鲜进口限制",
+    "summary": "据TKS.RU报道，俄罗斯政府已支持对海鲜进口实施新的限制。向俄罗斯出口海鲜的企业可能面临新的关税，并应检查更新的法规。"
+   },
+   "tr": {
+    "title": "Rus hükümeti yeni deniz ürünleri ithalat kısıtlamalarını destekliyor",
+    "summary": "TKS.RU'ya göre, Rus hükümeti deniz ürünleri ithalatına yönelik yeni kısıtlamaları destekledi. Rusya'ya deniz ürünleri ihraç eden firmalar yeni vergilerle karşılaşabilir ve güncellenmiş düzenlemeleri kontrol etmelidir."
+   },
+   "fa": {
+    "title": "دولت روسیه از محدودیت‌های جدید واردات محصولات دریایی حمایت می‌کند",
+    "summary": "به گزارش TKS.RU، دولت روسیه از محدودیت‌های جدید واردات محصولات دریایی حمایت کرده است. صادرکنندگان محصولات دریایی به روسیه ممکن است با عوارض جدیدی مواجه شوند و باید مقررات به‌روز شده را بررسی کنند."
+   },
+   "ar": {
+    "title": "الحكومة الروسية تدعم قيودًا جديدة على استيراد المأكولات البحرية",
+    "summary": "وفقًا لتقارير TKS.RU، دعمت الحكومة الروسية قيودًا جديدة على استيراد المأكولات البحرية. قد تواجه الشركات المصدرة للمأكولات البحرية إلى روسيا رسومًا جديدة ويجب عليها مراجعة اللوائح المحدثة."
+   }
+  },
+  "topic": "Пошлины и ставки",
+  "photo": "seafood import"
+ },
+ {
+  "news_id": "2701039eb8912185",
+  "slug": "2026-12-07-proposal-to-lower-tax-free-threshold-for-low-value-imports",
+  "day": "2026-12-07",
+  "title_en": "Proposal to lower tax-free threshold for low-value imports",
+  "summary_en": "Vietnam.vn reports a proposal to reduce the tax-free threshold for low-cost imported goods. Exporters to Russia should check if this change affects the VAT calculation for their shipments.",
+  "title_ru": "Предложение снизить необлагаемый налогом порог для дешевого импорта",
+  "summary_ru": "По данным Vietnam.vn, предложено снизить порог стоимости, ниже которого импортные товары не облагаются налогом. Экспортерам в Россию следует проверить, как это может повлиять на расчет НДС для их поставок.",
+  "source": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb2w3UmNkU2pMbzBlOXlnOWpiYU43NHBMcnZYMkw1QW5JM0l4ci1oY09PRTBGRDY1cU9mVXhHSHN0T2F5SDJ2YXdpX1VFYkNadnUxWnZ0MnhEcGxmSDM4bUZOYllETUNvb2FTbmhMdTNrSUFDNUduX2ctZEthZXQ3SDhIZE5mYVdLZUh6WXNYdWR1TDdV?oc=5",
+  "translations": {
+   "zh": {
+    "title": "关于降低低价值进口商品免税门槛的提案",
+    "summary": "越南新闻网报道了一项关于降低低成本进口商品免税门槛的提案。对俄罗斯出口商应检查此变更是否会影响其货物的增值税计算。"
+   },
+   "tr": {
+    "title": "Düşük değerli ithalat için vergiden muaf eşik değerinin düşürülmesi önerisi",
+    "summary": "Vietnam.vn, düşük maliyetli ithal mallar için vergiden muaf eşik değerinin düşürülmesi önerisini bildiriyor. Rusya'ya ihracat yapanlar, bu değişikliğin sevkiyatlarının KDV hesaplamasını etkileyip etkilemediğini kontrol etmelidir."
+   },
+   "fa": {
+    "title": "پیشنهاد کاهش آستانه معافیت مالیاتی برای واردات کم‌ارزش",
+    "summary": "Vietnam.vn گزارشی از پیشنهاد کاهش آستانه معافیت مالیاتی برای کالاهای وارداتی کم‌هزینه ارائه می‌دهد. صادرکنندگان به روسیه باید بررسی کنند که آیا این تغییر بر محاسبه مالیات بر ارزش افزوده محموله‌های آن‌ها تأثیر می‌گذارد یا خیر."
+   },
+   "ar": {
+    "title": "اقتراح بخفض الحد المعفى من الضرائب للواردات منخفضة القيمة",
+    "summary": "تقرير Vietnam.vn عن اقتراح بخفض الحد المعفى من الضرائب للسلع المستوردة منخفضة التكلفة. يجب على المصدرين إلى روسيا التحقق مما إذا كان هذا التغيير يؤثر على حساب ضريبة القيمة المضافة لشحناتهم."
+   }
+  },
+  "topic": "НДС и налоги",
+  "photo": "tax documents customs"
+ },
+ {
   "news_id": "c689b76ae47043c2",
   "slug": "2026-12-06-duty-free-sugar-imports-from-serbia-belarus-may-be-limited",
   "day": "2026-12-06",
