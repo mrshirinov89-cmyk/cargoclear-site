@@ -144,6 +144,12 @@
   .qgrid input:focus, .qgrid textarea:focus { outline: 2px solid #5eead4; outline-offset: 1px; }
   .qpair { display: grid; grid-template-columns: 1fr 92px; gap: 6px; }
   .qhint { margin: 12px 0 0; font-size: 13px; color: #b9cdd3; }
+  .qcode { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+  .qcode label { display: grid; gap: 5px; font-size: 13px; color: #b9cdd3; }
+  .qcode input { font: inherit; font-size: 22px; letter-spacing: 6px; width: 170px; color: #fff; background: rgba(3,11,18,.45); border: 1px solid rgba(255,255,255,.18); border-radius: 10px; padding: 9px 12px; }
+  .qcode input:focus { outline: 2px solid #5eead4; outline-offset: 1px; }
+  .quote .qleft { margin: 10px 0 0; font-size: 13px; color: #5eead4; }
+  .qnote a { color: #5eead4; }
   .qresult { margin-top: 16px; padding: 18px 20px; border-radius: 14px; background: rgba(3,11,18,.45); border: 1px solid rgba(255,255,255,.18); white-space: pre-line; font-size: 15px; line-height: 1.55; }
   .consent.need { outline: 2px solid #ef4444; outline-offset: 4px; border-radius: 6px; color: #fecaca; }
   .qgrid input.bad { border-color: #ef4444; box-shadow: 0 0 0 1px #ef4444; background: rgba(239,68,68,.12); }
@@ -622,7 +628,7 @@
       <div class="contact reveal">
         <div>
           <h2><span class="en">Calculate your duties right here</span><span class="ru">Рассчитайте платежи прямо здесь</span><span class="zh">在这里直接测算税费</span><span class="tr">Vergileri hemen burada hesaplayın</span><span class="fa">همین‌جا هزینه‌ها را محاسبه کنید</span><span class="ar">احسب الرسوم هنا مباشرة</span></h2>
-          <p><span class="en">Fill in the form and get the estimate on the site in about a minute: duty, VAT, customs fee and our service. No invoice? Choose the destination city — we estimate the market price ourselves. Free of charge.</span><span class="ru">Заполните форму — и через минуту получите расчёт прямо на сайте: пошлина, НДС, сбор и наша услуга. Нет инвойса? Просто выберите город доставки — рыночную цену оценим сами. Бесплатно.</span><span class="zh">填写表格，约一分钟即可在网站上获得测算：关税、增值税、手续费和我们的服务费。没有发票？只需选择目的城市——我们自行估算市场价格。免费。</span><span class="tr">Formu doldurun, yaklaşık bir dakika içinde hesaplamayı sitede görün: gümrük vergisi, KDV, harç ve hizmet bedelimiz. Faturanız yok mu? Teslimat şehrini seçin — piyasa fiyatını biz tahmin ederiz. Ücretsiz.</span><span class="fa">فرم را پر کنید و در حدود یک دقیقه محاسبه را همین‌جا در سایت ببینید: حقوق گمرکی، مالیات بر ارزش افزوده، کارمزد و خدمات ما. فاکتور ندارید؟ فقط شهر مقصد را انتخاب کنید — قیمت بازار را خودمان برآورد می‌کنیم. رایگان.</span><span class="ar">املأ النموذج واحصل على التقدير على الموقع خلال دقيقة تقريبًا: الرسوم الجمركية، الضريبة، رسم التخليص وخدمتنا. لا توجد فاتورة؟ اختر مدينة التسليم فقط — وسنقدّر سعر السوق بأنفسنا. مجانًا.</span></p>
+          <p><span class="en">Fill in the form and get the estimate on the site in about a minute: duty, VAT, customs fee and our service. No invoice? Choose the destination city — we estimate the market price ourselves. First 3 estimates are free — just confirm your e-mail with a code.</span><span class="ru">Заполните форму — и через минуту получите расчёт прямо на сайте: пошлина, НДС, сбор и наша услуга. Нет инвойса? Просто выберите город доставки — рыночную цену оценим сами. Первые 3 расчёта бесплатно — нужно только подтвердить почту кодом из письма.</span><span class="zh">填写表格，约一分钟即可在网站上获得测算：关税、增值税、手续费和我们的服务费。没有发票？只需选择目的城市——我们自行估算市场价格。前3次测算免费——只需用邮件验证码确认邮箱。</span><span class="tr">Formu doldurun, yaklaşık bir dakika içinde hesaplamayı sitede görün: gümrük vergisi, KDV, harç ve hizmet bedelimiz. Faturanız yok mu? Teslimat şehrini seçin — piyasa fiyatını biz tahmin ederiz. İlk 3 hesaplama ücretsiz — e-postanızı bir kodla doğrulamanız yeterli.</span><span class="fa">فرم را پر کنید و در حدود یک دقیقه محاسبه را همین‌جا در سایت ببینید: حقوق گمرکی، مالیات بر ارزش افزوده، کارمزد و خدمات ما. فاکتور ندارید؟ فقط شهر مقصد را انتخاب کنید — قیمت بازار را خودمان برآورد می‌کنیم. سه محاسبه اول رایگان است — فقط ایمیل خود را با کد تأیید کنید.</span><span class="ar">املأ النموذج واحصل على التقدير على الموقع خلال دقيقة تقريبًا: الرسوم الجمركية، الضريبة، رسم التخليص وخدمتنا. لا توجد فاتورة؟ اختر مدينة التسليم فقط — وسنقدّر سعر السوق بأنفسنا. أول 3 تقديرات مجانية — فقط أكّد بريدك الإلكتروني برمز.</span></p>
         </div>
         <div class="channels">
           <a class="channel" href="mailto:cargoclear8@gmail.com?subject=Customs%20estimate%20request">
@@ -650,9 +656,10 @@
             <label><span><span class="en">Weight, kg</span><span class="ru">Вес, кг</span><span class="zh">重量，公斤</span><span class="tr">Ağırlık, kg</span><span class="fa">وزن، کیلوگرم</span><span class="ar">الوزن، كغ</span></span><input name="weight" inputmode="decimal" required placeholder="20 000"></label>
             <label><span><span class="en">Invoice value — if you know it</span><span class="ru">Стоимость по инвойсу — если знаете</span><span class="zh">发票金额——如已知</span><span class="tr">Fatura değeri — biliyorsanız</span><span class="fa">ارزش فاکتور — اگر می‌دانید</span><span class="ar">قيمة الفاتورة — إن كنت تعرفها</span></span><span class="qpair"><input name="value" inputmode="decimal" placeholder="—"><select name="currency" aria-label="Currency"><option>USD</option><option>EUR</option><option>CNY</option><option>TRY</option><option>AED</option><option>RUB</option></select></span></label>
             <label><span><span class="en">Delivery city in Russia</span><span class="ru">Город доставки в России</span><span class="zh">俄罗斯交货城市</span><span class="tr">Rusya'da teslimat şehri</span><span class="fa">شهر تحویل در روسیه</span><span class="ar">مدينة التسليم في روسيا</span></span><select name="city"><option value="Москва">Moscow · Москва</option><option value="Санкт-Петербург">Saint Petersburg · Санкт-Петербург</option><option value="Новосибирск">Novosibirsk · Новосибирск</option><option value="Екатеринбург">Yekaterinburg · Екатеринбург</option><option value="Казань">Kazan · Казань</option><option value="Краснодар">Krasnodar · Краснодар</option><option value="Ростов-на-Дону">Rostov-on-Don · Ростов-на-Дону</option><option value="Новороссийск">Novorossiysk · Новороссийск</option><option value="Владивосток">Vladivostok · Владивосток</option><option value="Астрахань">Astrakhan · Астрахань</option><option value="Махачкала">Makhachkala · Махачкала</option><option value="Самара">Samara · Самара</option><option value="Другой город">Other city · Другой город</option></select></label>
+            <label><span><span class="en">Transport</span><span class="ru">Транспорт</span><span class="zh">运输方式</span><span class="tr">Taşıma</span><span class="fa">نوع حمل</span><span class="ar">وسيلة النقل</span></span><select name="transport"><option value="Авиа">Air · Авиа</option><option value="Авто">Truck · Авто</option><option value="Море">Sea · Море</option><option value="Ж/д">Rail · Ж/д</option><option value="">Not sure · Не знаю</option></select></label>
             <label><span>E-mail *</span><input name="email" type="email" autocomplete="email" required></label>
             <label><span><span class="en">Phone / WhatsApp *</span><span class="ru">Телефон / WhatsApp *</span><span class="zh">电话 / WhatsApp *</span><span class="tr">Telefon / WhatsApp *</span><span class="fa">تلفن / واتساپ *</span><span class="ar">الهاتف / واتساب *</span></span><input name="phone" type="tel" autocomplete="tel" required placeholder="+90 532 000 00 00"></label>
-            <label><span><span class="en">Comment (route, terms, questions)</span><span class="ru">Комментарий (маршрут, условия, вопросы)</span><span class="zh">备注（路线、条款、问题）</span><span class="tr">Yorum (güzergah, koşullar, sorular)</span><span class="fa">توضیحات (مسیر، شرایط، سوالات)</span><span class="ar">تعليق (المسار، الشروط، الأسئلة)</span></span><input name="comment"></label>
+            <label class="wide"><span><span class="en">Comment (route, terms, questions)</span><span class="ru">Комментарий (маршрут, условия, вопросы)</span><span class="zh">备注（路线、条款、问题）</span><span class="tr">Yorum (güzergah, koşullar, sorular)</span><span class="fa">توضیحات (مسیر، شرایط، سوالات)</span><span class="ar">تعليق (المسار، الشروط، الأسئلة)</span></span><input name="comment"></label>
           </div>
           <p class="qhint"><span class="en">Don't know the HS code, duty rate or price? No problem — describe the product: we pick the code, take the market price with delivery to the border and calculate duty, VAT and fees.</span><span class="ru">Не знаете код ТН ВЭД, ставку или цену? Не страшно — опишите товар: подберём код, возьмём рыночную цену с доставкой до границы и посчитаем пошлину, НДС и сборы.</span><span class="zh">不知道HS编码、税率或价格？没关系——描述产品即可：我们会匹配编码，按含运至边境的市场价计算关税、增值税和费用。</span><span class="tr">GTİP, vergi oranı veya fiyatı bilmiyor musunuz? Sorun değil — ürünü tarif edin: kodu seçer, sınıra teslim piyasa fiyatını alır, vergi, KDV ve ücretleri hesaplarız.</span><span class="fa">کد HS، نرخ عوارض یا قیمت را نمی‌دانید؟ مشکلی نیست — کالا را توصیف کنید: کد را انتخاب، قیمت بازار با حمل تا مرز را در نظر گرفته و عوارض، مالیات و هزینه‌ها را محاسبه می‌کنیم.</span><span class="ar">لا تعرف رمز HS أو نسبة الرسوم أو السعر؟ لا مشكلة — صِف المنتج: نختار الرمز ونأخذ سعر السوق مع الشحن حتى الحدود ونحسب الرسوم والضريبة والرسوم الأخرى.</span></p>
           <label class="consent"><input type="checkbox" name="consent" required> <span><span class="en">I agree to the processing of the data above to receive an estimate — see the</span><span class="ru">Согласен на обработку указанных данных для получения расчёта — см.</span><span class="zh">我同意处理上述数据以接收报价——请参阅</span><span class="tr">Yukarıdaki verilerin bir teklif almak için işlenmesini kabul ediyorum — bkz.</span><span class="fa">من با پردازش اطلاعات فوق جهت دریافت برآورد موافقم — مطالعه</span><span class="ar">أوافق على معالجة البيانات أعلاه لتلقي تقدير — راجع</span> <a href="/privacy.html"><span class="en">privacy policy</span><span class="ru">политику конфиденциальности</span><span class="zh">隐私政策</span><span class="tr">gizlilik politikası</span><span class="fa">خط‌مشی حفظ حریم خصوصی</span><span class="ar">سياسة الخصوصية</span></a></span></label>
@@ -665,6 +672,8 @@
           </div>
           <div class="qnote" id="qnote" role="status"></div>
           <div class="qresult allow-copy" id="qresult" hidden aria-live="polite"></div>
+          <div class="qcode" id="qcode" hidden><label><span><span class="en">Code from the e-mail</span><span class="ru">Код из письма</span><span class="zh">邮件中的验证码</span><span class="tr">E-postadaki kod</span><span class="fa">کد ارسال‌شده به ایمیل</span><span class="ar">الرمز من البريد</span></span><input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="000000"></label><button class="btn primary" type="button" id="qcode-ok"><span class="en">Confirm and calculate</span><span class="ru">Подтвердить и рассчитать</span><span class="zh">确认并计算</span><span class="tr">Onayla ve hesapla</span><span class="fa">تأیید و محاسبه</span><span class="ar">تأكيد وحساب</span></button><button class="btn glass" type="button" id="qcode-again"><span class="en">Send a new code</span><span class="ru">Прислать новый код</span><span class="zh">重新发送验证码</span><span class="tr">Yeni kod gönder</span><span class="fa">ارسال کد جدید</span><span class="ar">إرسال رمز جديد</span></button></div>
+          <p class="qleft" id="qleft" hidden></p>
           <template id="qmsg-copied"><span class="en">Request text copied — paste it into the chat (WeChat ID: CargoClear1).</span><span class="ru">Текст заявки скопирован — вставьте его в чат (WeChat ID: CargoClear1).</span><span class="zh">请求内容已复制——请粘贴到聊天中（微信号：CargoClear1）。</span><span class="tr">Talep metni kopyalandı — sohbete yapıştırın (WeChat ID: CargoClear1).</span><span class="fa">متن درخواست کپی شد — آن را در چت جای‌گذاری کنید (شناسه وی‌چت: CargoClear1).</span><span class="ar">تم نسخ نص الطلب — الصقه في المحادثة (معرّف ويتشات: CargoClear1).</span></template>
           <template id="qmsg-wait"><span class="en">Calculating… usually 20–40 seconds.</span><span class="ru">Считаем… обычно 20–40 секунд.</span><span class="zh">计算中……通常需要20–40秒。</span><span class="tr">Hesaplanıyor… genellikle 20–40 saniye.</span><span class="fa">در حال محاسبه… معمولاً ۲۰ تا ۴۰ ثانیه.</span><span class="ar">جارٍ الحساب… عادةً 20–40 ثانية.</span></template>
           <template id="qmsg-later"><span class="en">We received your request. The automatic estimate did not work for this product — our specialist will send it to your e-mail within one business day.</span><span class="ru">Заявку получили. Автоматически посчитать этот товар не вышло — специалист пришлёт расчёт на почту в течение рабочего дня.</span><span class="zh">我们已收到您的请求。该产品无法自动测算——专家将在一个工作日内发送到您的邮箱。</span><span class="tr">Talebinizi aldık. Bu ürün için otomatik hesaplama yapılamadı — uzmanımız bir iş günü içinde e-postanıza gönderecek.</span><span class="fa">درخواست شما را دریافت کردیم. محاسبه خودکار برای این کالا ممکن نشد — کارشناس ما ظرف یک روز کاری به ایمیل شما می‌فرستد.</span><span class="ar">استلمنا طلبك. تعذّر الحساب التلقائي لهذا المنتج — سيرسل مختصنا التقدير إلى بريدك خلال يوم عمل.</span></template>
@@ -672,6 +681,11 @@
           <template id="qmsg-email"><span class="en">Check the e-mail address.</span><span class="ru">Проверьте адрес почты.</span><span class="zh">请检查邮箱地址。</span><span class="tr">E-posta adresini kontrol edin.</span><span class="fa">آدرس ایمیل را بررسی کنید.</span><span class="ar">تحقق من البريد الإلكتروني.</span></template>
           <template id="qmsg-phone"><span class="en">Enter the phone with country code, at least 10 digits.</span><span class="ru">Укажите телефон с кодом страны, не меньше 10 цифр.</span><span class="zh">请输入带国家代码的电话，至少10位数字。</span><span class="tr">Telefonu ülke koduyla, en az 10 haneli girin.</span><span class="fa">تلفن را با کد کشور و حداقل ۱۰ رقم وارد کنید.</span><span class="ar">أدخل الهاتف مع رمز الدولة، 10 أرقام على الأقل.</span></template>
           <template id="qmsg-consent"><span class="en">Tick the consent to the processing of data — the box above the buttons.</span><span class="ru">Отметьте галочку согласия на обработку данных — над кнопками.</span><span class="zh">请勾选按钮上方的数据处理同意框。</span><span class="tr">Butonların üstündeki veri işleme onay kutusunu işaretleyin.</span><span class="fa">تیک موافقت با پردازش اطلاعات را بزنید — بالای دکمه‌ها.</span><span class="ar">ضع علامة الموافقة على معالجة البيانات — فوق الأزرار.</span></template>
+          <template id="qmsg-code-sent"><span class="en">We sent a 6-digit code to your e-mail. Enter it below — it is valid for 10 minutes. No e-mail? Check the Spam folder.</span><span class="ru">Отправили 6-значный код на вашу почту. Введите его ниже — он действует 10 минут. Нет письма? Загляните в «Спам».</span><span class="zh">我们已向您的邮箱发送6位验证码。请在下方输入——10分钟内有效。没收到？请查看垃圾邮件。</span><span class="tr">E-postanıza 6 haneli bir kod gönderdik. Aşağıya girin — 10 dakika geçerlidir. E-posta yok mu? Spam klasörüne bakın.</span><span class="fa">یک کد ۶ رقمی به ایمیل شما فرستادیم. آن را پایین وارد کنید — ۱۰ دقیقه اعتبار دارد. ایمیلی نیامد؟ پوشه اسپم را ببینید.</span><span class="ar">أرسلنا رمزًا من 6 أرقام إلى بريدك. أدخله أدناه — صالح لمدة 10 دقائق. لم يصل؟ تحقق من مجلد البريد العشوائي.</span></template>
+          <template id="qmsg-code-bad"><span class="en">Wrong or expired code. Check the e-mail or request a new code.</span><span class="ru">Код неверный или устарел. Проверьте письмо или запросите новый код.</span><span class="zh">验证码错误或已过期。请检查邮件或重新获取验证码。</span><span class="tr">Kod yanlış veya süresi dolmuş. E-postayı kontrol edin veya yeni kod isteyin.</span><span class="fa">کد نادرست است یا منقضی شده. ایمیل را بررسی کنید یا کد جدید بخواهید.</span><span class="ar">الرمز خاطئ أو منتهي الصلاحية. تحقق من البريد أو اطلب رمزًا جديدًا.</span></template>
+          <template id="qmsg-quota"><span class="en">You have used your 3 free estimates this month. Write to us on <a href="https://wa.me/79639493885">WhatsApp</a> — our specialist will calculate your shipment.</span><span class="ru">Вы использовали 3 бесплатных расчёта в этом месяце. Напишите нам в <a href="https://wa.me/79639493885">WhatsApp</a> — специалист посчитает вашу поставку.</span><span class="zh">您本月的3次免费测算已用完。请通过<a href="https://wa.me/79639493885">WhatsApp</a>联系我们——专家将为您测算。</span><span class="tr">Bu ayki 3 ücretsiz hesaplamanızı kullandınız. Bize <a href="https://wa.me/79639493885">WhatsApp</a> üzerinden yazın — uzmanımız sevkiyatınızı hesaplasın.</span><span class="fa">سه محاسبه رایگان این ماه را استفاده کرده‌اید. در <a href="https://wa.me/79639493885">واتس‌اپ</a> به ما پیام دهید — کارشناس ما محموله شما را محاسبه می‌کند.</span><span class="ar">لقد استخدمت 3 تقديرات مجانية هذا الشهر. راسلنا عبر <a href="https://wa.me/79639493885">واتساب</a> — سيحسب مختصنا شحنتك.</span></template>
+          <template id="qmsg-mail"><span class="en">We could not send the code right now. Your request is saved — our specialist will send the estimate to your e-mail within one business day.</span><span class="ru">Не получилось отправить код. Заявку сохранили — специалист пришлёт расчёт на почту в течение рабочего дня.</span><span class="zh">暂时无法发送验证码。您的请求已保存——专家将在一个工作日内发送测算到您的邮箱。</span><span class="tr">Şu anda kod gönderilemedi. Talebiniz kaydedildi — uzmanımız bir iş günü içinde e-postanıza gönderecek.</span><span class="fa">ارسال کد ممکن نشد. درخواست شما ذخیره شد — کارشناس ما ظرف یک روز کاری برآورد را به ایمیل شما می‌فرستد.</span><span class="ar">تعذّر إرسال الرمز الآن. تم حفظ طلبك — سيرسل مختصنا التقدير إلى بريدك خلال يوم عمل.</span></template>
+          <template id="qmsg-left"><span class="en">Free estimates left this month: {n} of 3</span><span class="ru">Осталось бесплатных расчётов в этом месяце: {n} из 3</span><span class="zh">本月剩余免费测算：{n}/3</span><span class="tr">Bu ay kalan ücretsiz hesaplama: {n}/3</span><span class="fa">محاسبه رایگان باقی‌مانده این ماه: {n} از ۳</span><span class="ar">التقديرات المجانية المتبقية هذا الشهر: {n} من 3</span></template>
           <template id="qmsg-required"><span class="en">Fill in company, country, product, weight, e-mail and phone, and tick the consent.</span><span class="ru">Заполните компанию, страну, товар, вес, почту и телефон и отметьте согласие.</span><span class="zh">请填写公司、国家、产品、重量、邮箱和电话，并勾选同意。</span><span class="tr">Şirket, ülke, ürün, ağırlık, e-posta ve telefonu doldurun ve onayı işaretleyin.</span><span class="fa">شرکت، کشور، کالا، وزن، ایمیل و تلفن را پر کنید و موافقت را تیک بزنید.</span><span class="ar">املأ الشركة والبلد والمنتج والوزن والبريد والهاتف وضع علامة الموافقة.</span></template>
         </form>
       </div>
@@ -790,6 +804,69 @@
     form.addEventListener("input", function (e) { if (e.target.classList) e.target.classList.remove("bad"); });
     form.addEventListener("change", function (e) { if (e.target.name === "consent" && e.target.checked) e.target.parentNode.classList.remove("need"); });
     function show(id) { document.getElementById("qnote").innerHTML = id ? document.getElementById(id).innerHTML : ""; }
+    var PANEL = "https://panel.cargoclear.ru", pending = null;
+    var codeBox = document.getElementById("qcode"), leftBox = document.getElementById("qleft");
+    var calcButton = form.querySelector("button[data-via=calc]");
+    function tokenKey(email) { return "cc_site_token_" + email.trim().toLowerCase(); }
+    function post(path, body) {
+      return fetch(PANEL + path, {method: "POST", body: JSON.stringify(body)})
+        .then(function (r) { return r.json().then(function (j) { j.status = r.status; return j; }); });
+    }
+    function showLeft(n) {
+      if (typeof n !== "number") return;
+      leftBox.innerHTML = document.getElementById("qmsg-left").innerHTML.split("{n}").join(String(n));
+      leftBox.hidden = false;
+    }
+    function fallbackLead() {
+      // Панель недоступна или почта не ушла — заявку всё равно отправляем, расчёт пришлёт специалист.
+      var d = pending.data;
+      ccSend("/public/site-request", {company: d.company, country: d.country, product: d.product,
+        volume: d.weight + " kg", value: d.value ? d.value + " " + d.currency : "",
+        contact: pending.contact, comment: "Город: " + d.city + "; транспорт: " + (d.transport || "не выбран") +
+          (d.comment ? "\n" + d.comment : ""),
+        consent: true, website: d.website, channel: "mail", lang: pending.lang});
+    }
+    function askCode() {
+      calcButton.disabled = true;
+      post("/public/site-code", pending.data).then(function (j) {
+        if (j.ok) {
+          codeBox.hidden = false; form.elements.code.value = ""; form.elements.code.focus();
+          showLeft(j.left); return show("qmsg-code-sent");
+        }
+        if (j.error === "quota") { codeBox.hidden = true; showLeft(0); return show("qmsg-quota"); }
+        if (j.status === 429) return show("qmsg-limit");
+        fallbackLead(); show("qmsg-mail");
+      }).catch(function () { fallbackLead(); show("qmsg-later"); })
+        .then(function () { calcButton.disabled = false; });
+    }
+    function runEstimate(token, code) {
+      var result = document.getElementById("qresult"), key = tokenKey(pending.data.email);
+      show("qmsg-wait"); result.hidden = true; calcButton.disabled = true;
+      var body = {}; for (var k in pending.data) body[k] = pending.data[k];
+      body.token = token; body.code = code;
+      post("/public/site-estimate", body).then(function (j) {
+        if (j.token) { try { localStorage.setItem(key, j.token); } catch (err) {} }
+        if (j.status === 401) {
+          if (token) { try { localStorage.removeItem(key); } catch (err) {} return askCode(); }
+          return show("qmsg-code-bad");
+        }
+        if (j.status === 429) return show("qmsg-limit");
+        codeBox.hidden = true;
+        if (j.error === "quota") { showLeft(0); return show("qmsg-quota"); }
+        if (j.estimate) { show(""); result.textContent = j.estimate; result.hidden = false; showLeft(j.left); }
+        else show("qmsg-later");
+      }).catch(function () { fallbackLead(); show("qmsg-later"); })
+        .then(function () { calcButton.disabled = false; });
+    }
+    document.getElementById("qcode-ok").addEventListener("click", function () {
+      var code = form.elements.code.value.replace(/\D/g, "");
+      if (!pending || code.length !== 6) { form.elements.code.focus(); return show("qmsg-code-bad"); }
+      runEstimate("", code);
+    });
+    document.getElementById("qcode-again").addEventListener("click", function () { if (pending) askCode(); });
+    form.elements.code.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") { e.preventDefault(); document.getElementById("qcode-ok").click(); }
+    });
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var f = form.elements, need = ["company", "country", "product", "weight", "email", "phone"];
@@ -817,24 +894,12 @@
       var contact = f.email.value.trim() + ", " + f.phone.value.trim();
       if (via === "calc") {
         // Расчёт как в боте: панель подбирает код ТН ВЭД, цену и считает платежи.
-        show("qmsg-wait"); result.hidden = true;
-        var button = form.querySelector("button[data-via=calc]"); button.disabled = true;
-        fetch("https://panel.cargoclear.ru/public/site-estimate", {method: "POST", body: JSON.stringify(data)})
-          .then(function (r) { return r.json().then(function (j) { j.status = r.status; return j; }); })
-          .then(function (j) {
-            if (j.status === 429) return show("qmsg-limit");
-            if (j.estimate) { show(""); result.textContent = j.estimate; result.hidden = false; }
-            else show("qmsg-later");
-          })
-          .catch(function () {
-            // Панель недоступна — заявку всё равно отправляем, расчёт пришлёт специалист.
-            ccSend("/public/site-request", {company: data.company, country: data.country, product: data.product,
-              volume: data.weight + " kg", value: data.value ? data.value + " " + data.currency : "",
-              contact: contact, comment: "Город: " + data.city + (data.comment ? "\n" + data.comment : ""),
-              consent: true, website: data.website, channel: "mail", lang: lang});
-            show("qmsg-later");
-          })
-          .then(function () { button.disabled = false; });
+        // Почту подтверждаем кодом из письма; после первого кода браузер хранит токен на 30 дней.
+        data.transport = f.transport.value;
+        pending = {data: data, contact: contact, lang: lang};
+        var saved = "";
+        try { saved = localStorage.getItem(tokenKey(data.email)) || ""; } catch (err) {}
+        if (saved) runEstimate(saved, ""); else askCode();
         ccSend("/public/hit", {kind: "form_calc"});
         return;
       }
@@ -842,7 +907,8 @@
       ccSend("/public/site-request", {
         company: data.company, country: data.country, product: data.product,
         volume: data.weight + " kg", value: data.value ? data.value + " " + data.currency : "", contact: contact,
-        comment: "Город: " + data.city + (data.comment ? "\n" + data.comment : ""), consent: true,
+        comment: "Город: " + data.city + "; транспорт: " + (f.transport.value || "не выбран") +
+          (data.comment ? "\n" + data.comment : ""), consent: true,
         website: data.website, channel: via, lang: lang
       });
       ccSend("/public/hit", {kind: "form_" + via});
@@ -854,6 +920,7 @@
         "Weight, kg: " + data.weight.trim(),
         "Invoice value: " + (data.value.trim() ? data.value.trim() + " " + data.currency : "—"),
         "Delivery city: " + data.city,
+        "Transport: " + (f.transport.value || "—"),
         "Contact: " + contact,
         "Comment: " + (data.comment.trim() || "—")
       ].join("\n");
