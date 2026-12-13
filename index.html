@@ -859,6 +859,10 @@
         .then(function () { calcButton.disabled = false; });
     }
     document.getElementById("qcode-ok").addEventListener("click", function () {
+      // Почта уже подтверждена (код использован, а расчёт не вышел) — повторяем по токену.
+      var saved = "";
+      try { saved = pending ? localStorage.getItem(tokenKey(pending.data.email)) || "" : ""; } catch (err) {}
+      if (saved) return runEstimate(saved, "");
       var code = form.elements.code.value.replace(/\D/g, "");
       if (!pending || code.length !== 6) { form.elements.code.focus(); return show("qmsg-code-bad"); }
       runEstimate("", code);
