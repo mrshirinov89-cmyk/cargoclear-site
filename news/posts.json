@@ -1,5 +1,36 @@
 [
  {
+  "news_id": "9460c72af7c8ca47",
+  "slug": "2026-12-14-recycling-fee-catches-up-after-two-years-for-cars-from-kazak",
+  "day": "2026-12-14",
+  "title_en": "Recycling fee catches up after two years for cars from Kazakhstan",
+  "summary_en": "Fontanka.ru reports that recycling fees are being applied retroactively to cars imported from Kazakhstan. Exporters of vehicles to Russia should verify if their shipments are subject to such fees.",
+  "title_ru": "Утильсбор догнал через два года для машин из Казахстана",
+  "summary_ru": "Фонтанка.ру сообщает, что утильсбор применяется задним числом к автомобилям, ввезенным из Казахстана. Экспортерам автомобилей в Россию следует проверить, подлежат ли их поставки таким сборам.",
+  "source": "ФОНТАНКА.ру",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GdGJJZmI5X1lyaFVma2Nrd0RnbWIySlhwSE1la2QzTVNuZ3oyQkk4SUtOaGdkd010S3paeDM5VmtXT0YxR0JPS1hTcmhFMmdRY2JaUS01NA?oc=5",
+  "translations": {
+   "zh": {
+    "title": "哈萨克斯坦进口汽车两年后需补缴回收处理费",
+    "summary": "Fontanka.ru报道称，从哈萨克斯坦进口的汽车需追溯缴纳回收处理费。对俄出口车辆的企业应核实其货物是否需缴纳此类费用。"
+   },
+   "tr": {
+    "title": "Kazakistan'dan Gelen Araçlar İçin Geriye Dönük Geri Dönüşüm Ücreti",
+    "summary": "Fontanka.ru, Kazakistan'dan ithal edilen araçlara geriye dönük geri dönüşüm ücreti uygulandığını bildiriyor. Rusya'ya araç ihraç edenler, sevkiyatlarının bu tür ücretlere tabi olup olmadığını kontrol etmelidir."
+   },
+   "fa": {
+    "title": "اعمال عوارض بازیافت با تاخیر دو ساله برای خودروهای وارداتی از قزاقستان",
+    "summary": "Fontanka.ru گزارش می‌دهد که عوارض بازیافت به صورت پس‌نگر بر خودروهای وارداتی از قزاقستان اعمال می‌شود. صادرکنندگان وسایل نقلیه به روسیه باید بررسی کنند که محموله‌های آنها مشمول چنین عوارضی است یا خیر."
+   },
+   "ar": {
+    "title": "تطبيق رسوم إعادة التدوير بأثر رجعي بعد عامين على السيارات المستوردة من كازاخستان",
+    "summary": "تقرير Fontanka.ru أن رسوم إعادة التدوير تُطبق بأثر رجعي على السيارات المستوردة من كازاخستان. يجب على مصدري المركبات إلى روسيا التحقق مما إذا كانت شحناتهم خاضعة لمثل هذه الرسوم."
+   }
+  },
+  "topic": "НДС и налоги",
+  "photo": "car import customs"
+ },
+ {
   "news_id": "3038151b6b2223a6",
   "slug": "2026-12-13-russian-customs-boosts-revenue-by-tackling-under-declaration",
   "day": "2026-12-13",
