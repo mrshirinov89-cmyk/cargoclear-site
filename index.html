@@ -204,6 +204,21 @@
   .price .row.tot { font-size: 17px; color: #5eead4; }
   .guides { margin-top: 18px; font-size: 14px; color: var(--ink-2); }
   .guides a { display: inline-block; margin: 6px 12px 0 0; color: var(--teal, #0f766e); font-weight: 600; }
+  .packs { margin-top: 44px; }
+  .packs h3 { font-size: 26px; margin: 0 0 6px; }
+  .packs-lead { color: var(--ink-2); margin: 0 0 22px; }
+  .packs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .pack { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 26px 24px; }
+  .pack.top { border: 2px solid var(--teal); background: var(--teal-soft); }
+  .pack h4 { margin: 0 0 8px; font-size: 16px; color: var(--teal); }
+  .pack .sum { align-self: flex-start; font-size: 34px; font-weight: 700; line-height: 1.1; color: var(--ink); direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+  .pack .per { font-size: 14px; color: var(--muted); margin: 4px 0 16px; }
+  .pack ul { margin: 0 0 22px; padding-inline-start: 20px; font-size: 15px; color: var(--ink-2); }
+  .pack li { margin-bottom: 7px; }
+  .pack .btn { margin-top: auto; align-self: flex-start; }
+  .pack .btn.glass { background: #fff; color: var(--teal); border: 1px solid var(--teal); }
+  .packs-note { font-size: 14px; color: var(--muted); margin: 16px 0 0; }
+  @media (max-width: 860px) { .packs-grid { grid-template-columns: 1fr; } }
   @media (max-width: 860px) { .price { grid-template-columns: 1fr; padding: 28px 20px; gap: 24px; } .price .big { font-size: 44px; } .price .tariff .big { font-size: 34px; } }
   .cl-box { display: grid; grid-template-columns: minmax(300px, 420px) 1fr; gap: 28px; background: linear-gradient(135deg, var(--teal-soft), #fff 70%); border: 1px solid var(--line); border-radius: 24px; padding: 28px; }
   .cl-label { display: block; font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 10px; }
@@ -504,6 +519,49 @@
             <p><span class="en">No Russian company needed. The contract, payment to the supplier, currency control, import and closing documents — all on our company.</span><span class="ru">Своя компания в России не нужна. Контракт, оплата поставщику, валютный контроль, импорт и закрывающие документы — на нашу компанию.</span><span class="zh">无需在俄罗斯设立公司。合同、向供应商付款、外汇监管、进口及结算单据——全部由我司承担。</span><span class="tr">Rusya'da şirket gerekmez. Sözleşme, tedarikçiye ödeme, döviz kontrolü, ithalat ve kapanış belgeleri — hepsi şirketimiz üzerinden.</span><span class="fa">نیازی به شرکت در روسیه نیست. قرارداد، پرداخت به تأمین‌کننده، کنترل ارزی، واردات و اسناد نهایی — همه به نام شرکت ما.</span><span class="ar">لا حاجة لشركة في روسيا. العقد والدفع للمورد والرقابة على العملة والاستيراد والمستندات الختامية — كلها عبر شركتنا.</span></p>
           </div>
         </div>
+      </div>
+      <div class="packs reveal" id="packages">
+        <h3><span class="en">Monthly support packages</span><span class="ru">Абонентское сопровождение</span><span class="zh">包月服务套餐</span><span class="tr">Aylık destek paketleri</span><span class="fa">بسته‌های پشتیبانی ماهانه</span><span class="ar">باقات الدعم الشهرية</span></h3>
+        <p class="packs-lead"><span class="en">For companies that import regularly: we run your foreign trade as an outside department.</span><span class="ru">Для компаний, которые ввозят регулярно: ведём ваш импорт как внешний отдел ВЭД.</span><span class="zh">适合经常进口的企业：我们担任您的外部外贸部门。</span><span class="tr">Düzenli ithalat yapan şirketler için: dış ticaret departmanınız gibi çalışırız.</span><span class="fa">برای شرکت‌هایی که مرتب واردات دارند: مانند واحد بازرگانی خارجی شما کار می‌کنیم.</span><span class="ar">للشركات التي تستورد بانتظام: نعمل كقسم تجارة خارجية لديكم.</span></p>
+        <div class="packs-grid">
+          <div class="pack">
+            <h4><span class="en">Advisory</span><span class="ru">Консультации</span><span class="zh">咨询服务</span><span class="tr">Danışmanlık</span><span class="fa">مشاوره</span><span class="ar">استشارات</span></h4>
+            <div class="sum">40 000 ₽</div>
+            <div class="per"><span class="en">per month, no shipments included</span><span class="ru">в месяц, без ведения поставок</span><span class="zh">每月，不含货物跟进</span><span class="tr">aylık, sevkiyat takibi hariç</span><span class="fa">ماهانه، بدون پیگیری محموله</span><span class="ar">شهريًا، دون متابعة الشحنات</span></div>
+            <ul>
+              <li><span class="en">HS codes, duty and VAT estimates</span><span class="ru">Коды ТН ВЭД, расчёт пошлин и НДС</span><span class="zh">海关编码、关税和增值税测算</span><span class="tr">GTİP kodları, vergi ve KDV hesabı</span><span class="fa">کد تعرفه، محاسبه حقوق گمرکی و مالیات</span><span class="ar">رموز HS وحساب الرسوم والضريبة</span></li>
+              <li><span class="en">Contract and invoice review</span><span class="ru">Проверка контрактов и инвойсов</span><span class="zh">审核合同和发票</span><span class="tr">Sözleşme ve fatura kontrolü</span><span class="fa">بررسی قرارداد و فاکتور</span><span class="ar">مراجعة العقود والفواتير</span></li>
+              <li><span class="en">Which certificates and permits you need</span><span class="ru">Какие нужны сертификаты и разрешения</span><span class="zh">说明所需证书和许可</span><span class="tr">Hangi sertifika ve izinler gerekli</span><span class="fa">گواهی‌ها و مجوزهای لازم</span><span class="ar">الشهادات والتصاريح المطلوبة</span></li>
+            </ul>
+            <a class="btn glass" href="#quote"><span class="en">Discuss</span><span class="ru">Обсудить</span><span class="zh">咨询</span><span class="tr">Görüşelim</span><span class="fa">گفتگو</span><span class="ar">تواصل معنا</span></a>
+          </div>
+          <div class="pack">
+            <h4><span class="en">Standard</span><span class="ru">Стандарт</span><span class="zh">标准套餐</span><span class="tr">Standart</span><span class="fa">استاندارد</span><span class="ar">الباقة القياسية</span></h4>
+            <div class="sum">90 000 ₽</div>
+            <div class="per"><span class="en">per month, up to 3 shipments</span><span class="ru">в месяц, до 3 поставок</span><span class="zh">每月，最多 3 票货</span><span class="tr">aylık, en fazla 3 sevkiyat</span><span class="fa">ماهانه، تا ۳ محموله</span><span class="ar">شهريًا، حتى 3 شحنات</span></div>
+            <ul>
+              <li><span class="en">Everything in Advisory</span><span class="ru">Всё из пакета «Консультации»</span><span class="zh">包含“咨询服务”全部内容</span><span class="tr">Danışmanlık paketindeki her şey</span><span class="fa">همه موارد بسته مشاوره</span><span class="ar">كل ما في باقة الاستشارات</span></li>
+              <li><span class="en">Document set for the declaration</span><span class="ru">Комплект документов для декларации</span><span class="zh">准备报关单证</span><span class="tr">Beyanname için belge seti</span><span class="fa">آماده‌سازی مدارک اظهارنامه</span><span class="ar">تجهيز مستندات البيان الجمركي</span></li>
+              <li><span class="en">Work with broker, carrier and warehouse</span><span class="ru">Работа с брокером, перевозчиком и складом</span><span class="zh">对接报关行、承运人和仓库</span><span class="tr">Gümrük müşaviri, taşıyıcı ve depo ile koordinasyon</span><span class="fa">هماهنگی با کارگزار، حمل‌کننده و انبار</span><span class="ar">التنسيق مع المخلص والناقل والمستودع</span></li>
+              <li><span class="en">Tracking until release</span><span class="ru">Контроль до выпуска товара</span><span class="zh">跟进至放行</span><span class="tr">Serbest bırakılana kadar takip</span><span class="fa">پیگیری تا ترخیص</span><span class="ar">المتابعة حتى الإفراج</span></li>
+            </ul>
+            <a class="btn glass" href="#quote"><span class="en">Discuss</span><span class="ru">Обсудить</span><span class="zh">咨询</span><span class="tr">Görüşelim</span><span class="fa">گفتگو</span><span class="ar">تواصل معنا</span></a>
+          </div>
+          <div class="pack top">
+            <h4><span class="en">Full support</span><span class="ru">Полное сопровождение</span><span class="zh">全程服务</span><span class="tr">Tam destek</span><span class="fa">پشتیبانی کامل</span><span class="ar">الدعم الكامل</span></h4>
+            <div class="sum">500 000 ₽</div>
+            <div class="per"><span class="en">for 3 months, up to 6 shipments a month</span><span class="ru">за 3 месяца, до 6 поставок в месяц</span><span class="zh">3 个月，每月最多 6 票货</span><span class="tr">3 ay için, ayda en fazla 6 sevkiyat</span><span class="fa">برای ۳ ماه، تا ۶ محموله در ماه</span><span class="ar">لمدة 3 أشهر، حتى 6 شحنات شهريًا</span></div>
+            <ul>
+              <li><span class="en">Everything in Standard</span><span class="ru">Всё из пакета «Стандарт»</span><span class="zh">包含“标准套餐”全部内容</span><span class="tr">Standart paketteki her şey</span><span class="fa">همه موارد بسته استاندارد</span><span class="ar">كل ما في الباقة القياسية</span></li>
+              <li><span class="en">Supplier search and checks</span><span class="ru">Поиск и проверка поставщиков</span><span class="zh">寻找并核查供应商</span><span class="tr">Tedarikçi arama ve kontrolü</span><span class="fa">جستجو و بررسی تأمین‌کننده</span><span class="ar">البحث عن الموردين والتحقق منهم</span></li>
+              <li><span class="en">Drafting the import contract</span><span class="ru">Подготовка внешнеторгового контракта</span><span class="zh">起草外贸合同</span><span class="tr">Dış ticaret sözleşmesinin hazırlanması</span><span class="fa">تنظیم قرارداد بازرگانی خارجی</span><span class="ar">إعداد عقد الاستيراد</span></li>
+              <li><span class="en">Help with certificates and permits</span><span class="ru">Помощь с сертификатами и разрешениями</span><span class="zh">协助办理证书和许可</span><span class="tr">Sertifika ve izinlerde destek</span><span class="fa">کمک در دریافت گواهی و مجوز</span><span class="ar">المساعدة في الشهادات والتصاريح</span></li>
+              <li><span class="en">Draft replies to customs requests</span><span class="ru">Проекты ответов на запросы таможни</span><span class="zh">起草对海关问询的答复</span><span class="tr">Gümrük taleplerine yanıt taslakları</span><span class="fa">پیش‌نویس پاسخ به درخواست‌های گمرک</span><span class="ar">إعداد مسودات الرد على طلبات الجمارك</span></li>
+            </ul>
+            <a class="btn primary" href="#quote"><span class="en">Discuss</span><span class="ru">Обсудить</span><span class="zh">咨询</span><span class="tr">Görüşelim</span><span class="fa">گفتگو</span><span class="ar">تواصل معنا</span></a>
+          </div>
+        </div>
+        <p class="packs-note"><span class="en">Prices include 22% VAT. Duties, taxes, broker, warehouse, transport and certification are paid separately. The fee is fixed for the period and does not depend on the actual number of shipments within the package.</span><span class="ru">Цены с НДС 22 %. Пошлины, налоги, услуги брокера, склад, перевозка и сертификация оплачиваются отдельно. Плата фиксирована за период и не зависит от фактического числа поставок в пределах пакета.</span><span class="zh">价格含 22% 增值税。关税、税费、报关行、仓储、运输和认证费用另付。费用按期固定，与套餐内实际货物票数无关。</span><span class="tr">Fiyatlara %22 KDV dahildir. Vergiler, gümrük müşaviri, depo, taşıma ve sertifikasyon ayrıca ödenir. Ücret dönem için sabittir ve paket içindeki fiili sevkiyat sayısına bağlı değildir.</span><span class="fa">قیمت‌ها شامل ۲۲٪ مالیات بر ارزش افزوده است. حقوق گمرکی، مالیات، کارگزار، انبار، حمل و گواهی جداگانه پرداخت می‌شود. هزینه برای دوره ثابت است و به تعداد واقعی محموله‌ها در محدوده بسته بستگی ندارد.</span><span class="ar">الأسعار شاملة ضريبة القيمة المضافة 22%. تُدفع الرسوم والضرائب وخدمات المخلص والتخزين والنقل والشهادات بشكل منفصل. الرسم ثابت للفترة ولا يتوقف على العدد الفعلي للشحنات ضمن الباقة.</span></p>
       </div>
     </div>
   </section>
