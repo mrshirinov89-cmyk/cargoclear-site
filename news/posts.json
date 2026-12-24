@@ -1,5 +1,36 @@
 [
  {
+  "news_id": "55716cb32d0e1f01",
+  "slug": "2026-12-24-russia-warns-nine-countries-of-possible-apple-import-restric",
+  "day": "2026-12-24",
+  "title_en": "Russia warns nine countries of possible apple import restrictions",
+  "summary_en": "Rosselkhoznadzor has warned nine countries about possible restrictions on apple supplies, according to Agroexpert. Exporters of apples to Russia should check for potential new phytosanitary barriers.",
+  "title_ru": "Россельхознадзор предупредил девять стран о возможных ограничениях на поставки яблок",
+  "summary_ru": "Россельхознадзор предупредил девять стран о возможных ограничениях на поставки яблок, сообщает Агроэксперт. Экспортерам яблок в Россию следует проверить возможные новые фитосанитарные барьеры.",
+  "source": "Агроэксперт",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPODBmUnlWT0gyU1g1UWV1VE5JLXdqVUFLRjlldUgySWZvYWctT01zY3A3Z2t6aTFyYUt2MGRzeEhXUG52Z2M3MlAwM0tzTU40T1pCejE0VHhSNDRwZDU4Vm1JeGd4QlRIZnZ2SmJGYTMyVlZ0MlJ6WG9VajBZSGdVb2ptWmJubnY5NWh0N1lMall2OWtZWmQ2OVZuNjl5QTV5d3NxVUhqYVc5bzM1NkJKdkJ4OEVGdmU2RzdRbDhXYms2MnZJb0xj?oc=5",
+  "translations": {
+   "zh": {
+    "title": "俄罗斯警告九国可能限制苹果进口",
+    "summary": "据Agroexpert报道，俄罗斯联邦兽医和植物卫生监督局已向九个国家发出警告，可能限制苹果供应。对俄苹果出口商应检查潜在的新植物检疫壁垒。"
+   },
+   "tr": {
+    "title": "Rusya dokuz ülkeye olası elma ithalat kısıtlamaları konusunda uyardı",
+    "summary": "Agroexpert'e göre, Rosselkhoznadzor dokuz ülkeye olası elma tedarik kısıtlamaları konusunda uyarıda bulundu. Rusya'ya elma ihracatçıları potansiyel yeni fitosaniter engelleri kontrol etmelidir."
+   },
+   "fa": {
+    "title": "روسیه به نه کشور در مورد محدودیت‌های احتمالی واردات سیب هشدار داد",
+    "summary": "به گزارش Agroexpert، سازمان Rosselkhoznadzor به نه کشور در مورد محدودیت‌های احتمالی عرضه سیب هشدار داده است. صادرکنندگان سیب به روسیه باید موانع بالقوه جدید بهداشت گیاهی را بررسی کنند."
+   },
+   "ar": {
+    "title": "روسيا تحذر تسع دول من قيود محتملة على استيراد التفاح",
+    "summary": "وفقًا لـAgroexpert، حذرت Rosselkhoznadzor تسع دول من قيود محتملة على إمدادات التفاح. يجب على مصدري التفاح إلى روسيا التحقق من الحواجز الصحية النباتية الجديدة المحتملة."
+   }
+  },
+  "topic": "Пошлины и ставки",
+  "photo": "apple crates"
+ },
+ {
   "news_id": "c94e2a9933f454bb",
   "slug": "2026-12-24-russia-to-impose-vat-and-new-duties-on-foreign-purchases-fro",
   "day": "2026-12-24",
