@@ -1,5 +1,36 @@
 [
  {
+  "news_id": "f537e83f6f211f71",
+  "slug": "2026-12-27-russian-watchdog-uncovers-illegal-pork-fat-schemes",
+  "day": "2026-12-27",
+  "title_en": "Russian watchdog uncovers illegal pork fat schemes",
+  "summary_en": "Agronews reports that Rosselkhoznadzor has uncovered schemes for the illegal circulation of pork fat. Exporters of food products to Russia should check that their goods comply with all veterinary and certification rules.",
+  "title_ru": "Россельхознадзор выявил схемы незаконного оборота свиного шпика",
+  "summary_ru": "По данным Agronews, Россельхознадзор выявил схемы незаконного оборота свиного шпика. Экспортерам пищевой продукции в Россию следует проверять соответствие своих товаров ветеринарным и сертификационным правилам.",
+  "source": "Agronews",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oMjExdV9HUGFnU2JoeHlPdjNPU2dlZ3hfY0M4VTB1dUJRYmtoYUE4MGUwSzVXMVgwWXBQcDU2c21mMzY3ck1xcmpKRUExZ3FtcmxJZlk0RXRwOWhvQ3ZiY1k0dm5NLXBsWGY4NUVrZGo?oc=5",
+  "translations": {
+   "zh": {
+    "title": "俄罗斯监管机构揭露非法猪油流通计划",
+    "summary": "Agronews报道，俄罗斯联邦兽医和植物卫生监督局（Rosselkhoznadzor）已揭露非法猪油流通计划。向俄罗斯出口食品的出口商应检查其货物是否符合所有兽医和认证规则。"
+   },
+   "tr": {
+    "title": "Rusya denetleyici kuruluşu yasadışı domuz yağı düzenlerini ortaya çıkardı",
+    "summary": "Agronews, Rosselkhoznadzor'un yasadışı domuz yağı dolaşımına yönelik düzenleri ortaya çıkardığını bildiriyor. Rusya'ya gıda ürünleri ihraç eden ihracatçılar, mallarının tüm veteriner ve sertifikasyon kurallarına uygun olduğunu kontrol etmelidir."
+   },
+   "fa": {
+    "title": "ناظر روسی طرح‌های غیرقانونی چربی خوک را کشف کرد",
+    "summary": "Agronews گزارش می‌دهد که Rosselkhoznadzor طرح‌هایی برای گردش غیرقانونی چربی خوک را کشف کرده است. صادرکنندگان محصولات غذایی به روسیه باید بررسی کنند که کالاهایشان با تمام قوانین دامپزشکی و صدور گواهینامه مطابقت دارد."
+   },
+   "ar": {
+    "title": "جهة الرقابة الروسية تكشف مخططات غير قانونية لدهن الخنزير",
+    "summary": "تقرير Agronews أن Rosselkhoznadzor كشف مخططات للتداول غير القانوني لدهن الخنزير. يجب على مصدري المنتجات الغذائية إلى روسيا التحقق من امتثال بضائعهم لجميع القواعد البيطرية والشهادات."
+   }
+  },
+  "topic": "Маркировка и сертификация",
+  "photo": "pork fat inspection"
+ },
+ {
   "news_id": "0f2050e8c834fca8",
   "slug": "2026-12-26-russian-federation-council-approves-three-year-extension-of",
   "day": "2026-12-26",
