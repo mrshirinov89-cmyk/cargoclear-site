@@ -1,5 +1,63 @@
 [
  {
+  "news_id": "989476f8f8a0894d",
+  "slug": "2026-12-28-duty-to-be-included-in-vat-calculation-for-foreign-online-or",
+  "day": "2026-12-28",
+  "title_en": "Duty to be included in VAT calculation for foreign online orders over €200",
+  "summary_en": "According to saomos.news, customs duty will be factored into the VAT calculation for foreign online purchases exceeding 200 euros. Exporters shipping goods to Russia via e-commerce platforms may need to review their pricing and tax compliance procedures.",
+  "title_ru": "Пошлину учтут при расчёте НДС на зарубежные онлайн-заказы свыше 200 евро",
+  "summary_ru": "Как сообщает saomos.news, таможенная пошлина будет учитываться при расчёте НДС для зарубежных онлайн-покупок стоимостью более 200 евро. Экспортёрам, отправляющим товары в Россию через интернет-магазины, следует проверить свои процедуры ценообразования и налогового соответствия.",
+  "source": "saomos.news",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRzdtTWFGeS0tVzE2eWI2dE1VMzQ0cEhrUzlVODFoV1VNM3h5M09mdkM0VWJhOUY3SGFUYURKQm1fWWtiTWdLZmVCRHlWU1o4UF95OWQ2RUREWWt4VnJmVDlDR2owOTM5NmktRFR1MlY4YUNtOEdyekRzRU9qRi1Cb2ctdm4tcFlJLUdfenJVYjZLRk5leWhYcGxPaHlORVNfNEIwSjdsbktsV0s2YVQ1S2V6Zw?oc=5",
+  "translations": {
+   "zh": {
+    "title": "超过200欧元的外国在线订单关税将计入增值税计算",
+    "summary": "据saomos.news报道，对于超过200欧元的外国在线购物，关税将被计入增值税计算中。通过电子商务平台向俄罗斯发货的出口商可能需要审查其定价和税务合规程序。"
+   },
+   "tr": {
+    "title": "200 Euro'yu Aşan Yabancı Çevrimiçi Siparişlerde Gümrük Vergisi KDV Hesaplamasına Dahil Edilecek",
+    "summary": "saomos.news'a göre, 200 Euro'yu aşan yabancı çevrimiçi alışverişlerde gümrük vergisi, KDV hesaplamasına dahil edilecek. E-ticaret platformları üzerinden Rusya'ya mal gönderen ihracatçıların fiyatlandırma ve vergi uyumluluk prosedürlerini gözden geçirmeleri gerekebilir."
+   },
+   "fa": {
+    "title": "حقوق گمرکی در محاسبه مالیات بر ارزش افزوده برای سفارش‌های آنلاین خارجی بالای 200 یورو لحاظ خواهد شد",
+    "summary": "به گزارش saomos.news، برای خریدهای آنلاین خارجی بیش از 200 یورو، حقوق گمرکی در محاسبه مالیات بر ارزش افزوده لحاظ خواهد شد. صادرکنندگانی که از طریق پلتفرم‌های تجارت الکترونیک کالا به روسیه ارسال می‌کنند، ممکن است نیاز به بازبینی رویه‌های قیمت‌گذاری و انطباق مالیاتی خود داشته باشند."
+   },
+   "ar": {
+    "title": "سيتم تضمين الرسوم الجمركية في حساب ضريبة القيمة المضافة للطلبات عبر الإنترنت الأجنبية التي تزيد عن 200 يورو",
+    "summary": "وفقًا لـ saomos.news، سيتم أخذ الرسوم الجمركية في الاعتبار عند حساب ضريبة القيمة المضافة للمشتريات عبر الإنترنت الأجنبية التي تزيد عن 200 يورو. قد يحتاج المصدرون الذين يشحنون البضائع إلى روسيا عبر منصات التجارة الإلكترونية إلى مراجعة إجراءات التسعير والامتثال الضريبي لديهم."
+   }
+  },
+  "topic": "Пошлины и ставки",
+  "photo": "online shopping packages"
+ },
+ {
+  "news_id": "c704afdd378f53a2",
+  "slug": "2026-12-28-belarus-to-expand-list-of-goods-subject-to-mandatory-labelin",
+  "day": "2026-12-28",
+  "title_en": "Belarus to expand list of goods subject to mandatory labeling in 2027",
+  "summary_en": "Newsweekly.by reports that Belarus will expand the list of goods subject to mandatory labeling starting in 2027. Exporters shipping goods to the EAEU may need to check new labeling requirements.",
+  "title_ru": "В Беларуси расширят перечень товаров для обязательной маркировки в 2027 году",
+  "summary_ru": "Издание newsweekly.by сообщает, что в Беларуси с 2027 года будет расширен перечень товаров, подлежащих обязательной маркировке. Экспортёрам, поставляющим товары в ЕАЭС, следует проверить новые требования к маркировке.",
+  "source": "newsweekly.by",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbl92aEhSM2ZGYjBKd0hqN01hYWxVelRwSGRSNGpfQzE3Y2g4aGdLX3llOXZLelRWVF9DY2ZUWFh5WlFQOE5wd2JTd2NkUkk3NHZSRkJOMEhULUpLVnViR2VRSF9Qb2Z2cjFYWEVNc202MHJWMS04TXBlMV9lV2RyeUpXLVVZaXBfYTBEc3U4eGdZWkNYNmZlN0pGSUg3NDkxek5PZjdSUnBOQWZVUU11dDNMWUpOWkJuTVE?oc=5",
+  "translations": {
+   "zh": {
+    "title": "白俄罗斯将于2027年扩大强制标签商品清单",
+    "summary": "据Newsweekly.by报道，白俄罗斯将从2027年开始扩大强制标签商品清单。向欧亚经济联盟出口货物的出口商可能需要检查新的标签要求。"
+   },
+   "tr": {
+    "title": "Belarus, 2027'de Zorunlu Etiketleme Kapsamındaki Ürün Listesini Genişletecek",
+    "summary": "Newsweekly.by'ın haberine göre, Belarus 2027'den itibaren zorunlu etiketleme kapsamındaki ürün listesini genişletecek. EAEU'ya mal ihraç eden ihracatçıların yeni etiketleme gerekliliklerini kontrol etmeleri gerekebilir."
+   },
+   "ar": {
+    "title": "بيلاروسيا ستوسع قائمة السلع الخاضعة للوسم الإلزامي في عام 2027",
+    "summary": "تذكر Newsweekly.by أن بيلاروسيا ستوسع قائمة السلع الخاضعة للوسم الإلزامي بدءًا من عام 2027. قد يحتاج المصدرون الذين يشحنون السلع إلى الاتحاد الاقتصادي الأوراسي (EAEU) إلى التحقق من متطلبات الوسم الجديدة."
+   }
+  },
+  "topic": "Маркировка и сертификация",
+  "photo": "product labeling"
+ },
+ {
   "news_id": "0a95933da3d4af81",
   "slug": "2026-12-27-new-customs-rules-to-change-delivery-system-for-goods-from-f",
   "day": "2026-12-27",
