@@ -105,15 +105,19 @@
   "translations": {
    "zh": {
     "title": "俄罗斯因缺少证书禁止进口18吨中国农产品",
-    "summary": "据车里雅宾斯克媒体报道，俄罗斯联邦兽医和植物卫生监督局因缺少必要证书，已禁止进口18吨中国蔬菜和水果。对俄出口新鲜农产品的出口商应确保所有植物检疫和认证文件齐全，以避免货物被拒收。"
+    "summary": "据车里雅宾斯克媒体报道，俄罗斯联邦兽医和植物卫生监督局因缺少所需证书，已禁止进口18吨中国蔬菜和水果。向俄罗斯出口新鲜农产品的出口商应确保所有植物检疫和认证文件齐全，以避免货物被拒收。"
    },
    "tr": {
     "title": "Rusya, eksik sertifika nedeniyle 18 ton Çin ürününün ithalatını yasakladı",
-    "summary": "Çelyabinsk haber ajansının bildirdiğine göre, Rosselkhoznadzor gerekli bir sertifikanın eksikliği nedeniyle 18 ton Çin sebze ve meyvesinin ithalatını yasakladı. Rusya'ya taze ürün ihraç eden ihracatçılar, sevkiyat reddini önlemek için tüm fitosaniter ve sertifikasyon belgelerinin eksiksiz olduğundan emin olmalıdır."
+    "summary": "Çelyabinsk haber ajansının bildirdiğine göre, Rosselkhoznadzor gerekli bir sertifikanın eksikliği nedeniyle 18 ton Çin sebze ve meyvesinin ithalatını yasakladı. Rusya'ya taze ürün ihraç edenler, sevkiyat reddini önlemek için tüm fitosaniter ve sertifikasyon belgelerinin tam olduğundan emin olmalıdır."
    },
    "ar": {
-    "title": "روسيا تحظر استيراد 18 طنًا من المنتجات الصينية بسبب شهادة مفقودة",
-    "summary": "حظرت الهيئة الفيدرالية للرقابة البيطرية والنباتية (روس‌سلكهوزنادزور) استيراد 18 طنًا من الخضار والفواكه الصينية بسبب غياب شهادة مطلوبة، كما أفادت وسيلة إعلام محلية في تشيليابينسك. يجب على مصدري المنتجات الطازجة إلى روسيا التأكد من اكتمال جميع وثائق الصحة النباتية والشهادات لتجنب رفض الشحنات."
+    "title": "روسيا تحظر استيراد 18 طناً من المنتجات الزراعية الصينية بسبب شهادة مفقودة",
+    "summary": "حظرت الهيئة الفيدرالية للرقابة البيطرية والنباتية (روسيلخوزنادزور) استيراد 18 طناً من الخضار والفواكه الصينية بسبب غياب شهادة مطلوبة، كما أفادت وسيلة إعلامية في تشيليابينسك. يجب على مصدري المنتجات الطازجة إلى روسيا التأكد من اكتمال جميع المستندات الصحية النباتية والشهادات لتجنب رفض الشحنات."
+   },
+   "fa": {
+    "title": "روسیه به دلیل فقدان گواهی، واردات 18 تن محصولات کشاورزی چین را ممنوع کرد",
+    "summary": "به گزارش رسانه خبری چلیابینسک، سازمان نظارت دامپزشکی و گیاهپزشکی روسیه (روس‌سلخوزنادزور) به دلیل عدم وجود گواهی مورد نیاز، واردات 18 تن میوه و سبزیجات چینی را ممنوع کرده است. صادرکنندگان محصولات تازه به روسیه باید اطمینان حاصل کنند که کلیه اسناد بهداشت گیاهی و گواهی‌ها کامل باشند تا از رد محموله جلوگیری شود."
    }
   },
   "topic": "Ограничения и санкции",
